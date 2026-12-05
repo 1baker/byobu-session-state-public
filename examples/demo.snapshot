@@ -1,0 +1,8 @@
+session_name=demo
+active_window_position=0
+window_count=1
+window_indexes[0]=0
+window_names[0]=editor
+window_active_panes[0]=0
+window_pane_counts[0]=1
+window_0_pane_paths[0]=/workspace/demo
